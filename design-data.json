@@ -1,0 +1,460 @@
+{
+  "app_info": {
+    "name": "de-vanzare.ro",
+    "description": "Platformă modernă de anunțuri pentru piața românească",
+    "version": "1.0.0",
+    "language": "română"
+  },
+  "color_scheme": {
+    "primary": {
+      "main": "#4F46E5",
+      "dark": "#4338CA",
+      "light": "#6366F1"
+    },
+    "secondary": {
+      "main": "#7C3AED",
+      "dark": "#6D28D9",
+      "light": "#8B5CF6"
+    },
+    "gradients": {
+      "primary": "from-indigo-500 to-purple-600",
+      "hero": "from-indigo-500 to-purple-600",
+      "special_section": "from-indigo-900 via-purple-900 to-pink-900",
+      "button": "from-indigo-500 to-purple-600",
+      "card_hover": "from-indigo-50 to-purple-50"
+    },
+    "background": {
+      "primary": "#FFFFFF",
+      "secondary": "#F9FAFB",
+      "tertiary": "#F3F4F6"
+    },
+    "text": {
+      "primary": "#1F2937",
+      "secondary": "#6B7280",
+      "tertiary": "#9CA3AF",
+      "white": "#FFFFFF"
+    },
+    "status": {
+      "success": "#10B981",
+      "warning": "#F59E0B",
+      "error": "#EF4444",
+      "info": "#3B82F6"
+    }
+  },
+  "typography": {
+    "headings": {
+      "h1": {
+        "size": "3xl",
+        "mobile_size": "6xl",
+        "weight": "bold",
+        "color": "white",
+        "gradient": "from-white to-purple-100"
+      },
+      "h2": {
+        "size": "4xl",
+        "mobile_size": "5xl",
+        "weight": "bold",
+        "color": "white"
+      },
+      "h3": {
+        "size": "sm",
+        "weight": "bold",
+        "color": "gray-800"
+      }
+    },
+    "body": {
+      "large": {
+        "size": "lg",
+        "mobile_size": "xl",
+        "color": "white/90"
+      },
+      "medium": {
+        "size": "base",
+        "color": "gray-700"
+      },
+      "small": {
+        "size": "sm",
+        "color": "gray-600"
+      }
+    }
+  },
+  "spacing": {
+    "container": {
+      "padding": "1rem",
+      "max_width": "7xl"
+    },
+    "sections": {
+      "padding_y": "16",
+      "padding_x": "4"
+    },
+    "components": {
+      "padding": "4",
+      "margin": "4",
+      "gap": "4"
+    }
+  },
+  "components": {
+    "navbar": {
+      "height": "16",
+      "background": {
+        "default": "gradient-to-r from-indigo-500 to-purple-600",
+        "scrolled": "white/95 backdrop-blur-sm"
+      },
+      "logo": {
+        "size": "2xl",
+        "weight": "bold",
+        "color": {
+          "default": "white",
+          "scrolled": "indigo-600"
+        }
+      },
+      "menu_items": {
+        "spacing": "8",
+        "color": {
+          "default": "white",
+          "scrolled": "gray-700"
+        }
+      },
+      "buttons": {
+        "auth": {
+          "background": "white/20 backdrop-blur-sm",
+          "border": "2px solid white",
+          "color": "white",
+          "padding": "px-4 py-2",
+          "border_radius": "lg"
+        },
+        "add_listing": {
+          "background": "gradient-to-r from-indigo-500 to-purple-600",
+          "color": "white",
+          "padding": "px-4 py-2",
+          "border_radius": "lg"
+        }
+      }
+    },
+    "hero_section": {
+      "height": "400px",
+      "background": "gradient-to-r from-indigo-500 to-purple-600",
+      "content": {
+        "max_width": "3xl",
+        "alignment": "center",
+        "text_color": "white"
+      },
+      "search_bar": {
+        "background": "white",
+        "border_radius": "lg",
+        "padding": "p-2",
+        "shadow": "xl",
+        "input": {
+          "padding": "px-4 py-3 pl-10",
+          "border_radius": "lg",
+          "placeholder": "Ce cauți?",
+          "color": "gray-700"
+        },
+        "button": {
+          "background": "indigo-600",
+          "hover_background": "indigo-700",
+          "color": "white",
+          "padding": "px-8 py-3",
+          "border_radius": "lg"
+        }
+      }
+    },
+    "category_grid": {
+      "layout": "grid",
+      "columns": {
+        "mobile": "1",
+        "sm": "2",
+        "md": "3",
+        "lg": "4",
+        "xl": "5"
+      },
+      "gap": "4",
+      "card": {
+        "background": "white",
+        "border_radius": "xl",
+        "shadow": "lg",
+        "hover_shadow": "2xl",
+        "padding": "p-4",
+        "border": "border-gray-100",
+        "hover_border": "border-indigo-200",
+        "hover_effects": {
+          "scale": "105%",
+          "translate_y": "-8px",
+          "duration": "300ms"
+        }
+      },
+      "icon": {
+        "container": {
+          "background": "gradient-to-br from-indigo-100 to-purple-100",
+          "hover_background": "gradient-to-br from-indigo-200 to-purple-200",
+          "padding": "p-3",
+          "border_radius": "xl"
+        },
+        "size": "24",
+        "color": "indigo-600",
+        "hover_color": "indigo-700"
+      }
+    },
+    "special_section": {
+      "background": "gradient-to-br from-indigo-900 via-purple-900 to-pink-900",
+      "overlay": "black bg-opacity-20",
+      "decorative_elements": [
+        {
+          "type": "circle",
+          "position": "top-20 left-10",
+          "size": "w-32 h-32",
+          "background": "white bg-opacity-10",
+          "blur": "blur-xl"
+        },
+        {
+          "type": "circle",
+          "position": "bottom-20 right-10",
+          "size": "w-40 h-40",
+          "background": "purple-300 bg-opacity-10",
+          "blur": "blur-xl"
+        }
+      ],
+      "content": {
+        "background": "white bg-opacity-10 backdrop-blur-lg",
+        "border_radius": "2xl",
+        "padding": "p-8 md:p-12",
+        "border": "border-white border-opacity-20"
+      }
+    },
+    "forms": {
+      "container": {
+        "background": "white",
+        "border_radius": "lg",
+        "shadow": "xl",
+        "padding": "p-8",
+        "max_width": "md"
+      },
+      "input": {
+        "background": "transparent",
+        "border": "none",
+        "outline": "none",
+        "padding": "px-4 py-3",
+        "color": "gray-700"
+      },
+      "button": {
+        "primary": {
+          "background": "indigo-600",
+          "hover_background": "indigo-700",
+          "color": "white",
+          "padding": "px-6 py-3",
+          "border_radius": "lg",
+          "weight": "semibold"
+        }
+      }
+    },
+    "cards": {
+      "default": {
+        "background": "white",
+        "border_radius": "lg",
+        "shadow": "lg",
+        "padding": "p-6"
+      },
+      "listing": {
+        "background": "white",
+        "border_radius": "lg",
+        "shadow": "md",
+        "hover_shadow": "lg",
+        "overflow": "hidden",
+        "transition": "all duration-300"
+      }
+    },
+    "footer": {
+      "background": "gradient-to-r from-indigo-500 to-purple-600",
+      "text_color": "white",
+      "padding": "py-8",
+      "links": {
+        "spacing": "gap-6",
+        "color": "white",
+        "hover": "underline",
+        "size": "sm"
+      }
+    }
+  },
+  "animations": {
+    "framer_motion": {
+      "fade_in": {
+        "initial": { "opacity": 0, "y": 20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.5 }
+      },
+      "slide_down": {
+        "initial": { "opacity": 0, "y": -20 },
+        "animate": { "opacity": 1, "y": 0 },
+        "transition": { "duration": 0.2 }
+      },
+      "scale_hover": {
+        "hover": { "scale": 1.05 },
+        "transition": { "duration": 0.3 }
+      }
+    },
+    "transitions": {
+      "default": "transition-all duration-300",
+      "colors": "transition-colors duration-300",
+      "opacity": "transition-opacity duration-300"
+    }
+  },
+  "categories": [
+    {
+      "id": 1,
+      "name": "Auto & Moto",
+      "slug": "auto-moto",
+      "description": "Mașini, motociclete, piese auto și accesorii",
+      "icon": "car",
+      "order": 1
+    },
+    {
+      "id": 2,
+      "name": "Imobiliare",
+      "slug": "imobiliare",
+      "description": "Apartamente, case, terenuri de vânzare și închiriere",
+      "icon": "building",
+      "order": 2
+    },
+    {
+      "id": 3,
+      "name": "Telefoane & Tablete",
+      "slug": "telefoane-tablete",
+      "description": "Smartphone-uri, tablete și accesorii",
+      "icon": "smartphone",
+      "order": 3
+    },
+    {
+      "id": 4,
+      "name": "Modă & Frumusețe",
+      "slug": "moda-frumusete",
+      "description": "Îmbrăcăminte, încălțăminte, cosmetice și accesorii",
+      "icon": "shopping-bag",
+      "order": 4
+    },
+    {
+      "id": 5,
+      "name": "Casa & Grădina",
+      "slug": "casa-gradina",
+      "description": "Mobilier, decorațiuni, unelte și echipamente",
+      "icon": "home",
+      "order": 5
+    },
+    {
+      "id": 6,
+      "name": "Mama & Copilul",
+      "slug": "mama-copilul",
+      "description": "Produse pentru copii, jucării și articole pentru mame",
+      "icon": "baby",
+      "order": 6
+    },
+    {
+      "id": 7,
+      "name": "Sport & Timp Liber",
+      "slug": "sport-timp-liber",
+      "description": "Echipamente sportive, hobby-uri și activități recreative",
+      "icon": "activity",
+      "order": 7
+    },
+    {
+      "id": 8,
+      "name": "Servicii",
+      "slug": "servicii",
+      "description": "Servicii profesionale, consultanță și asistență",
+      "icon": "briefcase",
+      "order": 8
+    },
+    {
+      "id": 9,
+      "name": "Animale",
+      "slug": "animale",
+      "description": "Animale de companie, accesorii și hrană",
+      "icon": "paw",
+      "order": 9
+    },
+    {
+      "id": 10,
+      "name": "Agricultură",
+      "slug": "agricultura",
+      "description": "Echipamente agricole, semințe și produse pentru fermă",
+      "icon": "tractor",
+      "order": 10
+    },
+    {
+      "id": 11,
+      "name": "Industrie",
+      "slug": "industrie",
+      "description": "Echipamente industriale, unelte și mașini",
+      "icon": "tool",
+      "order": 11
+    },
+    {
+      "id": 12,
+      "name": "Altele",
+      "slug": "altele",
+      "description": "Produse și servicii diverse",
+      "icon": null,
+      "order": 12
+    }
+  ],
+  "icons": {
+    "lucide_icons": [
+      "Search", "Grid", "List", "Plus", "ChevronLeft", "ChevronRight",
+      "Car", "Building2", "Smartphone", "ShoppingBag", "Home", "Baby",
+      "Activity", "Dog", "Briefcase", "Tractor", "Wrench", "Gem", "Star",
+      "Bell", "Heart", "User", "Menu", "ChevronDown", "LogOut",
+      "MessageSquare", "FileText", "PlusCircle"
+    ]
+  },
+  "responsive_breakpoints": {
+    "mobile": "0px",
+    "sm": "640px",
+    "md": "768px",
+    "lg": "1024px",
+    "xl": "1280px",
+    "2xl": "1536px"
+  },
+  "layout_patterns": {
+    "container": {
+      "max_width": "7xl",
+      "margin": "mx-auto",
+      "padding": "px-4"
+    },
+    "grid": {
+      "categories": "grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5",
+      "listings": "grid-cols-1 md:grid-cols-2 lg:grid-cols-3"
+    },
+    "flex": {
+      "center": "flex items-center justify-center",
+      "between": "flex items-center justify-between",
+      "column": "flex flex-col"
+    }
+  },
+  "text_content": {
+    "hero": {
+      "title": "Găsește exact ce cauți",
+      "subtitle": "Mii de anunțuri verificate te așteaptă",
+      "search_placeholder": "Ce cauți?",
+      "search_button": "Caută"
+    },
+    "navigation": {
+      "listings": "Anunțuri",
+      "add_listing": "Adaugă anunț",
+      "login": "Autentificare",
+      "my_account": "Contul meu",
+      "my_listings": "Anunțurile mele",
+      "favorites": "Favorite",
+      "messages": "Mesaje",
+      "profile": "Profil",
+      "logout": "Deconectare"
+    },
+    "footer": {
+      "help": "Ajutor",
+      "about": "Despre noi",
+      "faq": "Întrebări frecvente",
+      "privacy": "Politica de confidențialitate",
+      "terms": "Termeni și condiții",
+      "contact": "Contact",
+      "copyright": "© 2023 De-Vanzare.ro. Toate drepturile rezervate."
+    }
+  }
+}
